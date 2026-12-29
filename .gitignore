@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Project data
+data/
+
+# Logs
+logs/
+
+# Power BI temporary files
+*.tmp
+# Virtual environments
+.venv/
+venv/
